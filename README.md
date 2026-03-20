@@ -1,53 +1,55 @@
 # NOVA + Claude Code Quick Start
 
-Drop `CLAUDE.md` in any folder to give Claude Code full knowledge of ID.me's
-NOVA design system and Fragno Web Components.
-
-## What's included
-
-- **Color tokens** — brand forest/sage palette, full neutral scale, semantic error/success/warning/info
-- **Typography** — Inter font, 12-step type scale
-- **Spacing** — 8-pt grid with named tokens
-- **Border, radius & shadow** — full token reference
-- **Fragno components (stable)** — Button, Input, Select, Badge, Alert, Modal, Tabs, Card, Checkbox, Radio, Toggle, Tooltip, Spinner, Skeleton, Avatar, Divider
-- **Provisional components** — DataTable, StatusBadge, EmptyState, Wizard
-- **Layout conventions** — page shell, card grid, form layout
-- **Build rules** — do's and don'ts
-- **Accessibility baseline**
-- **Local dev setup** — tarball workaround + npm config
-- **Event wiring cheat-sheet** — all `fragno-*` custom events
+Drop `CLAUDE.md` in any folder to give Claude Code full knowledge of ID.me's NOVA design system.
 
 ## Quick Start
 
-1. Copy `CLAUDE.md` from this repo into your working folder
-2. Run `claude` in that folder
-3. Claude Code will automatically pick up the NOVA context
+1. **Download** [`CLAUDE.md`](https://raw.githubusercontent.com/kmlme/nova-claude-quick-start/main/CLAUDE.md)
+2. **Save** it to your working folder
+3. **Run** `claude` in that folder
+4. **Build** with NOVA tokens automatically!
 
-## Usage
+## What's Inside
 
-Once `CLAUDE.md` is in your project folder, you can prompt Claude naturally:
+- ✅ NOVA color tokens (forest, sage, neutrals, etc.)
+- ✅ Typography scale (Inter font)
+- ✅ Spacing system (8pt grid)
+- ✅ Component patterns for React/Next.js
+- ✅ Brand asset guidance (don't hallucinate logos!)
+- ✅ Fragno status (React vs Web Components)
 
-```
-Create a policy card grid with a "Create policy" button using Fragno components
-```
+## Important Notes
 
-```
-Add an empty state for when the communities list is empty
-```
+### Brand Assets
+Claude **cannot accurately recreate ID.me logos**. The CLAUDE.md file instructs Claude to:
+- Direct users to download official SVGs from [docs.id.me/brand-assets](https://docs.id.me/brand-assets/brand-assets/brand-guidelines)
+- Use placeholders like `[ID.me Logo Here]` in documents
 
-```
-Wire up the filter tabs to show/hide card sections
-```
+### Fragno Availability
+- **Fragno Web Components** — Available now for Rails/HTML
+- **Fragno React package** — Work in progress, not yet on npm
+- **For Next.js/React** — Build provisional components using NOVA tokens (patterns included in CLAUDE.md)
 
-Claude will use NOVA tokens and Fragno components automatically.
+## Brand Assets (Download Manually)
 
-## Local Fragno Setup
+Download official assets from [ID.me Brand Guidelines](https://docs.id.me/brand-assets/brand-assets/brand-guidelines):
 
-Fragno lives on an internal Artifactory registry. See Section 10 of `CLAUDE.md`
-for the tarball download workaround and npm cert config.
+| Asset | Format | Color |
+|-------|--------|-------|
+| Logo Navy | SVG | #172F55 |
+| Logo White | SVG | #FFFFFF |
+| Sign-in Button | SVG | Green |
+| Verify Button | SVG | Green |
 
 ## Documentation
 
-- [Quick Start Guide](https://idmeinc.atlassian.net/wiki/spaces/EN/pages/4457726026)
-- [Complete Setup Guide](https://idmeinc.atlassian.net/wiki/spaces/EN/pages/4457300095)
-- [NOVA Integration Guide](https://idmeinc.atlassian.net/wiki/spaces/EN/pages/4457005085)
+- [Quick Start Guide (2 min)](https://idmeinc.atlassian.net/wiki/spaces/EN/pages/4457726026) — Confluence
+- [Complete Setup Guide](https://idmeinc.atlassian.net/wiki/spaces/EN/pages/4457300095) — Confluence
+- [NOVA Integration Guide](https://idmeinc.atlassian.net/wiki/spaces/EN/pages/4457005085) — Alex's guide
+- [Fragno Storybook](https://fragno.idme.cc) — Component showcase
+
+## Questions?
+
+- **Kim Manalo** — Claude Code setup
+- **Alexandre Coelho** — NOVA Design System
+- **Ka'o Carlos** — Strategy
